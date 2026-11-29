@@ -3,22 +3,22 @@ name: KFS
 target: https://hr.kenyaforestservice.org
 status: up
 since: 2026-11-19T10:13:27.928Z
-lastUpdated: 2026-11-28T19:54:25.078Z
+lastUpdated: 2026-11-29T01:02:42.300Z
 consecutiveFailures: 0
 consecutiveDegraded: 0
 today:
-  d: 2026-11-28
-  n: 3
-  down: 0
-  deg: 0
-  sum: 1397
-  max: 563
-window:
-  d: 2026-11-28T19:44:45.017Z
+  d: 2026-11-29
   n: 1
   down: 0
   deg: 0
-  sum: 428
-  max: 428
-responseTime: 428
+  sum: 476
+  max: 476
+window:
+  d: 2026-11-28T19:44:45.017Z
+  n: 2
+  down: 0
+  deg: 0
+  sum: 904
+  max: 476
+responseTime: 476
 code: 200
