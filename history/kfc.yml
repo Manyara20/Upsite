@@ -3,22 +3,22 @@ name: KFC
 target: https://kfc.ac.ke
 status: up
 since: 2026-11-19T10:13:28.645Z
-lastUpdated: 2026-12-05T11:51:05.348Z
+lastUpdated: 2026-12-05T19:40:33.135Z
 consecutiveFailures: 0
 consecutiveDegraded: 0
 today:
   d: 2026-12-05
+  n: 3
+  down: 0
+  deg: 0
+  sum: 1314
+  max: 449
+window:
+  d: 2026-12-05T06:53:41.430Z
   n: 2
   down: 0
   deg: 0
-  sum: 865
-  max: 446
-window:
-  d: 2026-12-05T06:53:41.430Z
-  n: 1
-  down: 0
-  deg: 0
-  sum: 446
-  max: 446
-responseTime: 446
+  sum: 895
+  max: 449
+responseTime: 449
 code: 200
