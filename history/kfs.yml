@@ -3,24 +3,24 @@ name: KFS
 target: https://hr.kenyaforestservice.org
 status: down
 since: 2026-12-08T05:15:01.077Z
-lastUpdated: 2026-12-08T05:15:01.077Z
-consecutiveFailures: 2
+lastUpdated: 2026-12-08T16:52:37.644Z
+consecutiveFailures: 3
 consecutiveDegraded: 0
 today:
   d: 2026-12-08
-  n: 1
-  down: 1
+  n: 2
+  down: 2
   deg: 0
-  sum: 10000
-  max: 10000
+  sum: 20001
+  max: 10001
 window:
   d: 2026-12-08T01:37:32.041Z
-  n: 1
-  down: 1
+  n: 2
+  down: 2
   deg: 0
-  sum: 10000
-  max: 10000
-responseTime: 10000
+  sum: 20001
+  max: 10001
+responseTime: 10001
 error: Timed out after 10000ms
 incident:
   id: kfs-1796706901077
@@ -29,5 +29,5 @@ incident:
   reason: Timed out after 10000ms
   issue: 12
   issueUrl: https://github.com/Manyara20/Upsite/issues/12
-  lastCommentAt: 1796706901077
+  lastCommentAt: 1796748757644
   lastCommentReason: Timed out after 10000ms

@@ -10,7 +10,7 @@
     "branch": "main"
   },
   "overall": "down",
-  "generatedAt": 1796728376312,
+  "generatedAt": 1796748759781,
   "monitors": [
     {
       "id": "kichaka",
@@ -27,8 +27,8 @@
       "state": {
         "status": "up",
         "since": 1787732027429,
-        "lastCheck": 1796706881981,
-        "lastLatency": 177,
+        "lastCheck": 1796748738533,
+        "lastLatency": 156,
         "lastCode": 200,
         "consecutiveFailures": 0
       },
@@ -509,9 +509,9 @@
           "ms": 164
         },
         {
-          "t": 1796706881981,
+          "t": 1796748738533,
           "s": "up",
-          "ms": 177,
+          "ms": 156,
           "c": 200
         }
       ],
@@ -1238,10 +1238,10 @@
         },
         {
           "d": "2026-12-08",
-          "n": 1,
+          "n": 2,
           "down": 0,
           "deg": 0,
-          "sum": 177,
+          "sum": 333,
           "max": 177
         }
       ],
@@ -1274,10 +1274,10 @@
       "state": {
         "status": "down",
         "since": 1796706901077,
-        "lastCheck": 1796706901077,
-        "lastLatency": 10000,
+        "lastCheck": 1796748757644,
+        "lastLatency": 10001,
         "lastError": "Timed out after 10000ms",
-        "consecutiveFailures": 2
+        "consecutiveFailures": 3
       },
       "recent": [
         {
@@ -1756,9 +1756,9 @@
           "ms": 9999
         },
         {
-          "t": 1796706901077,
+          "t": 1796748757644,
           "s": "down",
-          "ms": 10000,
+          "ms": 10001,
           "e": "Timed out after 10000ms"
         }
       ],
@@ -2485,18 +2485,18 @@
         },
         {
           "d": "2026-12-08",
-          "n": 1,
-          "down": 1,
+          "n": 2,
+          "down": 2,
           "deg": 0,
-          "sum": 10000,
-          "max": 10000
+          "sum": 20001,
+          "max": 10001
         }
       ],
       "uptime": {
         "day": 0,
-        "week": 0.8666666666666667,
-        "month": 0.9550561797752809,
-        "quarter": 0.9881235154394299
+        "week": 0.8125,
+        "month": 0.9444444444444444,
+        "quarter": 0.985781990521327
       },
       "latency": {
         "avg": 499,
@@ -2520,8 +2520,8 @@
       "state": {
         "status": "up",
         "since": 1787732028034,
-        "lastCheck": 1796706881851,
-        "lastLatency": 167,
+        "lastCheck": 1796748742886,
+        "lastLatency": 208,
         "lastCode": 200,
         "consecutiveFailures": 0
       },
@@ -3002,9 +3002,9 @@
           "ms": 195
         },
         {
-          "t": 1796706881851,
+          "t": 1796748742886,
           "s": "up",
-          "ms": 167,
+          "ms": 208,
           "c": 200
         }
       ],
@@ -3731,11 +3731,11 @@
         },
         {
           "d": "2026-12-08",
-          "n": 1,
+          "n": 2,
           "down": 0,
           "deg": 0,
-          "sum": 167,
-          "max": 167
+          "sum": 375,
+          "max": 208
         }
       ],
       "uptime": {
@@ -3766,8 +3766,8 @@
       "state": {
         "status": "up",
         "since": 1787737328859,
-        "lastCheck": 1796706883026,
-        "lastLatency": 307,
+        "lastCheck": 1796748739831,
+        "lastLatency": 269,
         "lastCode": 200,
         "consecutiveFailures": 0
       },
@@ -4248,9 +4248,9 @@
           "ms": 272
         },
         {
-          "t": 1796706883026,
+          "t": 1796748739831,
           "s": "up",
-          "ms": 307,
+          "ms": 269,
           "c": 200
         }
       ],
@@ -4977,10 +4977,10 @@
         },
         {
           "d": "2026-12-08",
-          "n": 1,
+          "n": 2,
           "down": 0,
           "deg": 0,
-          "sum": 307,
+          "sum": 576,
           "max": 307
         }
       ],
@@ -5012,8 +5012,8 @@
       "state": {
         "status": "up",
         "since": 1795083208645,
-        "lastCheck": 1796706885423,
-        "lastLatency": 483,
+        "lastCheck": 1796748744057,
+        "lastLatency": 523,
         "lastCode": 200,
         "consecutiveFailures": 0
       },
@@ -5494,9 +5494,9 @@
           "ms": 525
         },
         {
-          "t": 1796706885423,
+          "t": 1796748744057,
           "s": "up",
-          "ms": 483,
+          "ms": 523,
           "c": 200
         }
       ],
@@ -6223,18 +6223,18 @@
         },
         {
           "d": "2026-12-08",
-          "n": 1,
+          "n": 2,
           "down": 0,
           "deg": 0,
-          "sum": 483,
-          "max": 483
+          "sum": 1006,
+          "max": 523
         }
       ],
       "uptime": {
         "day": 1,
         "week": 1,
-        "month": 0.9662921348314607,
-        "quarter": 0.9334916864608076
+        "month": 0.9666666666666667,
+        "quarter": 0.933649289099526
       },
       "latency": {
         "avg": 597,
@@ -6258,8 +6258,8 @@
       "state": {
         "status": "up",
         "since": 1787743047044,
-        "lastCheck": 1796706883454,
-        "lastLatency": 218,
+        "lastCheck": 1796748740544,
+        "lastLatency": 224,
         "lastCode": 200,
         "consecutiveFailures": 0
       },
@@ -6740,9 +6740,9 @@
           "ms": 219
         },
         {
-          "t": 1796706883454,
+          "t": 1796748740544,
           "s": "up",
-          "ms": 218,
+          "ms": 224,
           "c": 200
         }
       ],
@@ -7469,11 +7469,11 @@
         },
         {
           "d": "2026-12-08",
-          "n": 1,
+          "n": 2,
           "down": 0,
           "deg": 0,
-          "sum": 218,
-          "max": 218
+          "sum": 442,
+          "max": 224
         }
       ],
       "uptime": {
@@ -7504,8 +7504,8 @@
       "state": {
         "status": "up",
         "since": 1789433566816,
-        "lastCheck": 1796706883076,
-        "lastLatency": 74,
+        "lastCheck": 1796748741161,
+        "lastLatency": 36,
         "lastCode": 200,
         "consecutiveFailures": 0
       },
@@ -7986,9 +7986,9 @@
           "ms": 33
         },
         {
-          "t": 1796706883076,
+          "t": 1796748741161,
           "s": "up",
-          "ms": 74,
+          "ms": 36,
           "c": 200
         }
       ],
@@ -8667,10 +8667,10 @@
         },
         {
           "d": "2026-12-08",
-          "n": 1,
+          "n": 2,
           "down": 0,
           "deg": 0,
-          "sum": 74,
+          "sum": 110,
           "max": 74
         }
       ],
@@ -8678,11 +8678,11 @@
         "day": 1,
         "week": 1,
         "month": 1,
-        "quarter": 0.9974093264248705
+        "quarter": 0.9974160206718347
       },
       "latency": {
         "avg": 44,
-        "p95": 57,
+        "p95": 56,
         "min": 19,
         "max": 77
       }
