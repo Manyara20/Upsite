@@ -1,5 +1,14 @@
 [
   {
+    "id": "kfs-1796706901077",
+    "monitorId": "kfs",
+    "startedAt": 1796706901077,
+    "severity": "down",
+    "reason": "Timed out after 10000ms",
+    "issue": 12,
+    "issueUrl": "https://github.com/Manyara20/Upsite/issues/12"
+  },
+  {
     "id": "kfc-1795053855947",
     "monitorId": "kfc",
     "startedAt": 1795053855947,

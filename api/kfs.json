@@ -12,12 +12,12 @@
   "secure": false,
   "intervalSeconds": 300,
   "state": {
-    "status": "up",
-    "since": 1795083207928,
-    "lastCheck": 1796660431531,
-    "lastLatency": 9999,
+    "status": "down",
+    "since": 1796706901077,
+    "lastCheck": 1796706901077,
+    "lastLatency": 10000,
     "lastError": "Timed out after 10000ms",
-    "consecutiveFailures": 1
+    "consecutiveFailures": 2
   },
   "recent": [
     {
@@ -1624,17 +1624,15 @@
       "t": 1796693852041,
       "s": "down",
       "ms": 9999
+    },
+    {
+      "t": 1796706901077,
+      "s": "down",
+      "ms": 10000,
+      "e": "Timed out after 10000ms"
     }
   ],
   "daily": [
-    {
-      "d": "2026-09-08",
-      "n": 7,
-      "down": 0,
-      "deg": 0,
-      "sum": 3130,
-      "max": 516
-    },
     {
       "d": "2026-09-09",
       "n": 7,
@@ -2354,13 +2352,21 @@
       "deg": 0,
       "sum": 10388,
       "max": 9999
+    },
+    {
+      "d": "2026-12-08",
+      "n": 1,
+      "down": 1,
+      "deg": 0,
+      "sum": 10000,
+      "max": 10000
     }
   ],
   "uptime": {
-    "day": 0.5,
-    "week": 0.9333333333333333,
-    "month": 0.967741935483871,
-    "quarter": 0.990632318501171
+    "day": 0,
+    "week": 0.8666666666666667,
+    "month": 0.9550561797752809,
+    "quarter": 0.9881235154394299
   },
   "latency": {
     "avg": 499,
@@ -2369,6 +2375,15 @@
     "max": 5738
   },
   "incidents": [
+    {
+      "id": "kfs-1796706901077",
+      "monitorId": "kfs",
+      "startedAt": 1796706901077,
+      "severity": "down",
+      "reason": "Timed out after 10000ms",
+      "issue": 12,
+      "issueUrl": "https://github.com/Manyara20/Upsite/issues/12"
+    },
     {
       "id": "kfs-1795053855943",
       "monitorId": "kfs",
