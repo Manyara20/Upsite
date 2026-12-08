@@ -14,11 +14,11 @@ today:
   sum: 10388
   max: 9999
 window:
-  d: 2026-12-07T07:13:07.456Z
-  n: 1
-  down: 1
+  d: 2026-12-08T01:37:32.041Z
+  n: 0
+  down: 0
   deg: 0
-  sum: 9999
-  max: 9999
+  sum: 0
+  max: 0
 responseTime: 9999
 error: Timed out after 10000ms
