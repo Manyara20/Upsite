@@ -14,10 +14,10 @@
   "state": {
     "status": "down",
     "since": 1796706901077,
-    "lastCheck": 1796748757644,
-    "lastLatency": 10001,
+    "lastCheck": 1796782510601,
+    "lastLatency": 10000,
     "lastError": "Timed out after 10000ms",
-    "consecutiveFailures": 3
+    "consecutiveFailures": 4
   },
   "recent": [
     {
@@ -1629,17 +1629,15 @@
       "t": 1796752493346,
       "s": "down",
       "ms": 10001
+    },
+    {
+      "t": 1796782510601,
+      "s": "down",
+      "ms": 10000,
+      "e": "Timed out after 10000ms"
     }
   ],
   "daily": [
-    {
-      "d": "2026-09-09",
-      "n": 7,
-      "down": 0,
-      "deg": 0,
-      "sum": 3196,
-      "max": 562
-    },
     {
       "d": "2026-09-10",
       "n": 7,
@@ -2359,13 +2357,21 @@
       "deg": 0,
       "sum": 20001,
       "max": 10001
+    },
+    {
+      "d": "2026-12-09",
+      "n": 1,
+      "down": 1,
+      "deg": 0,
+      "sum": 10000,
+      "max": 10000
     }
   ],
   "uptime": {
     "day": 0,
-    "week": 0.8125,
-    "month": 0.9444444444444444,
-    "quarter": 0.985781990521327
+    "week": 0.75,
+    "month": 0.9318181818181818,
+    "quarter": 0.9831730769230769
   },
   "latency": {
     "avg": 499,
