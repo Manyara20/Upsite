@@ -14,11 +14,11 @@ today:
   sum: 2202
   max: 1957
 window:
-  d: 2026-12-10T13:50:05.447Z
-  n: 1
+  d: 2026-12-11T09:00:31.049Z
+  n: 0
   down: 0
   deg: 0
-  sum: 1957
-  max: 1957
+  sum: 0
+  max: 0
 responseTime: 1957
 code: 200
