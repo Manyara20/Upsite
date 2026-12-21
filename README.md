@@ -19,7 +19,7 @@ product, git is the database — with a Next.js status site in place of Sapper.
 | 🟩 [CampaignHQ](https://campaignhq.top) | up | 135 ms | 100.00% | 100.00% | 100.00% | 100.00% | [graph](./graphs/campaign-top.svg) |
 | 🟩 [Cece Beauty](https://cecebeauty.co.ke) | up | 42 ms | 100.00% | 100.00% | 100.00% | 100.00% | [graph](./graphs/cecebeauty.svg) |
 
-_Updated 2026-12-21 01:49 UTC by [the uptime workflow](../../actions/workflows/uptime.yml)._
+_Updated 2026-12-21 06:12 UTC by [the uptime workflow](../../actions/workflows/uptime.yml)._
 <!-- upsite:status:end -->
 
 ---
