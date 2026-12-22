@@ -3,22 +3,22 @@ name: Kichaka
 target: https://kichaka.top
 status: up
 since: 2026-08-26T08:13:47.429Z
-lastUpdated: 2026-12-22T19:21:04.922Z
+lastUpdated: 2026-12-22T23:54:23.547Z
 consecutiveFailures: 0
 consecutiveDegraded: 0
 today:
   d: 2026-12-22
-  n: 3
+  n: 4
   down: 0
   deg: 0
-  sum: 932
+  sum: 1057
   max: 595
 window:
   d: 2026-12-22T22:51:13.252Z
-  n: 0
+  n: 1
   down: 0
   deg: 0
-  sum: 0
-  max: 0
-responseTime: 595
+  sum: 125
+  max: 125
+responseTime: 125
 code: 200
