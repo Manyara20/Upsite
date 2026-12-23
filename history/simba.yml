@@ -3,22 +3,22 @@ name: Simba 2027
 target: https://bitok.campaignhq.top
 status: up
 since: 2026-11-12T00:48:38.069Z
-lastUpdated: 2026-12-23T18:56:12.686Z
+lastUpdated: 2026-12-23T23:41:11.432Z
 consecutiveFailures: 0
 consecutiveDegraded: 0
 today:
   d: 2026-12-23
-  n: 3
+  n: 4
   down: 0
   deg: 0
-  sum: 1214
-  max: 424
+  sum: 1654
+  max: 440
 window:
   d: 2026-12-23T22:42:26.063Z
-  n: 0
+  n: 1
   down: 0
   deg: 0
-  sum: 0
-  max: 0
-responseTime: 387
+  sum: 440
+  max: 440
+responseTime: 440
 code: 200
