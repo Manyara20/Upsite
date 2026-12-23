@@ -3,22 +3,22 @@ name: KFC
 target: https://kfc.ac.ke
 status: up
 since: 2026-11-19T10:13:28.645Z
-lastUpdated: 2026-12-23T04:54:56.841Z
-consecutiveFailures: 0
+lastUpdated: 2026-12-23T12:00:43.368Z
+consecutiveFailures: 1
 consecutiveDegraded: 0
 today:
   d: 2026-12-23
-  n: 1
-  down: 0
+  n: 2
+  down: 1
   deg: 0
-  sum: 418
-  max: 418
+  sum: 10419
+  max: 10001
 window:
   d: 2026-12-23T05:27:13.717Z
-  n: 0
-  down: 0
+  n: 1
+  down: 1
   deg: 0
-  sum: 0
-  max: 0
-responseTime: 418
-code: 200
+  sum: 10001
+  max: 10001
+responseTime: 10001
+error: Timed out after 10000ms
