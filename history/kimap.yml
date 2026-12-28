@@ -3,22 +3,22 @@ name: KIMAP
 target: https://kimap.org
 status: up
 since: 2026-08-26T08:13:48.034Z
-lastUpdated: 2026-12-27T23:44:41.845Z
+lastUpdated: 2026-12-28T03:25:54.973Z
 consecutiveFailures: 0
 consecutiveDegraded: 0
 today:
-  d: 2026-12-27
-  n: 5
-  down: 0
-  deg: 0
-  sum: 880
-  max: 213
-window:
-  d: 2026-12-27T21:59:11.762Z
+  d: 2026-12-28
   n: 1
   down: 0
   deg: 0
-  sum: 155
-  max: 155
-responseTime: 155
+  sum: 193
+  max: 193
+window:
+  d: 2026-12-27T21:59:11.762Z
+  n: 2
+  down: 0
+  deg: 0
+  sum: 348
+  max: 193
+responseTime: 193
 code: 200
