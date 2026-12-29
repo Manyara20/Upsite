@@ -3,22 +3,22 @@ name: CampaignHQ
 target: https://campaignhq.top
 status: up
 since: 2026-08-26T11:17:27.044Z
-lastUpdated: 2026-12-29T04:22:39.464Z
+lastUpdated: 2026-12-29T12:54:49.679Z
 consecutiveFailures: 0
 consecutiveDegraded: 0
 today:
   d: 2026-12-29
-  n: 1
+  n: 2
   down: 0
   deg: 0
-  sum: 191
-  max: 191
+  sum: 583
+  max: 392
 window:
   d: 2026-12-29T01:36:45.991Z
-  n: 1
+  n: 2
   down: 0
   deg: 0
-  sum: 191
-  max: 191
-responseTime: 191
+  sum: 583
+  max: 392
+responseTime: 392
 code: 200
