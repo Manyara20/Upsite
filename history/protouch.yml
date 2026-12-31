@@ -3,22 +3,22 @@ name: Protouch
 target: https://protouch.co.ke
 status: up
 since: 2026-08-26T09:42:08.859Z
-lastUpdated: 2026-12-31T10:31:04.032Z
+lastUpdated: 2026-12-31T18:04:34.709Z
 consecutiveFailures: 0
 consecutiveDegraded: 0
 today:
   d: 2026-12-31
-  n: 2
+  n: 3
   down: 0
   deg: 0
-  sum: 519
+  sum: 700
   max: 274
 window:
   d: 2026-12-31T14:06:59.633Z
-  n: 0
+  n: 1
   down: 0
   deg: 0
-  sum: 0
-  max: 0
-responseTime: 245
+  sum: 181
+  max: 181
+responseTime: 181
 code: 200
