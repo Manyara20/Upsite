@@ -3,22 +3,22 @@ name: Cece Beauty
 target: https://cecebeauty.co.ke
 status: up
 since: 2026-09-15T00:52:46.816Z
-lastUpdated: 2027-01-02T01:26:00.600Z
+lastUpdated: 2027-01-02T08:14:14.648Z
 consecutiveFailures: 0
 consecutiveDegraded: 0
 today:
   d: 2027-01-02
+  n: 2
+  down: 0
+  deg: 0
+  sum: 110
+  max: 57
+window:
+  d: 2027-01-02T05:29:54.083Z
   n: 1
   down: 0
   deg: 0
-  sum: 53
-  max: 53
-window:
-  d: 2027-01-02T05:29:54.083Z
-  n: 0
-  down: 0
-  deg: 0
-  sum: 0
-  max: 0
-responseTime: 53
+  sum: 57
+  max: 57
+responseTime: 57
 code: 200
